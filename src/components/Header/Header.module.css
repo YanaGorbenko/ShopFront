@@ -1,0 +1,32 @@
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  gap: 40px;
+  width: 1240px;
+  padding-bottom: 24px;
+}
+
+.logo {
+  width: 160px;
+  height: 22px;
+}
+
+.icons {
+  display: flex;
+  flex-direction: row;
+  gap: 14px;
+}
+
+.menuSvg {
+  width: 24px;
+  height: 24px;
+  fill: black;
+  transition: all 0.3 ease;
+}
+
+.menuSvg:hover {
+  fill: rgba(0, 0, 0, 0.4);
+}

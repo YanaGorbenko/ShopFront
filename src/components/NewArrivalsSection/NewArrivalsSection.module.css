@@ -1,0 +1,59 @@
+.newSection {
+  width: 1440px;
+  margin: 0 auto;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.newBox {
+  width: 1240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 50px;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.productList {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.viewBtn {
+  box-sizing: border-box;
+  width: 218px;
+  height: 52px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 62px;
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: #000000;
+  background-color: white;
+  cursor: pointer;
+}
+
+.newArrivals {
+  margin-bottom: 64px;
+}
+
+.newArrivals .newBox {
+  padding-bottom: 72px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.top {
+  margin-bottom: 100px;
+}

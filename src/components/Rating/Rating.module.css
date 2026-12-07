@@ -1,0 +1,46 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.starsContainer {
+  position: relative;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.emptyStars,
+.fullStars {
+  display: flex;
+  gap: 4px;
+}
+
+.emptyStars .star {
+  width: 18px;
+  height: 18px;
+  filter: grayscale(100%) opacity(0.3);
+}
+
+.fullStars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.fullStars .star {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.ratingText {
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 19px;
+  color: #000000;
+}

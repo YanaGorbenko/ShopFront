@@ -1,0 +1,73 @@
+.sectionReview {
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow: hidden;
+  margin-bottom: 170px;
+}
+
+.topOfSection {
+  display: flex;
+  justify-content: space-between;
+  width: 1240px;
+  margin: 0 auto;
+  margin-bottom: 40px;
+}
+.title {
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 50px;
+  color: #000000;
+  text-align: center;
+}
+
+.buttonBox {
+  display: flex;
+  gap: 16px;
+}
+
+:global(.swiper-button-prev-custom),
+:global(.swiper-button-next-custom) {
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.swiper {
+  /* Оставляем твои отступы для "окна" */
+  padding: 0 100px !important;
+  overflow: visible;
+}
+
+/* 👇 Все карточки по умолчанию МУТНЫЕ */
+.slide {
+  height: auto;
+  opacity: 0.4;
+  transition: opacity 0.3s ease;
+}
+
+.swiper {
+  /* Отступы создают "окно", благодаря которому видны кусочки по краям */
+  padding: 20px 100px !important;
+  overflow: visible;
+}
+
+/* Все карточки по умолчанию мутные */
+.slide {
+  height: auto;
+  opacity: 0.4;
+  transition: opacity 0.3s ease;
+}
+
+/* 👇 Делаем четкими активную карточку и две следующие за ней */
+.swiper :global(.swiper-slide-active),
+.swiper :global(.swiper-slide-active) + :global(.swiper-slide),
+.swiper
+  :global(.swiper-slide-active)
+  + :global(.swiper-slide)
+  + :global(.swiper-slide) {
+  opacity: 1;
+}

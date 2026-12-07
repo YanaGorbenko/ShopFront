@@ -1,0 +1,61 @@
+.card {
+  margin-bottom: 28px;
+}
+
+.photo {
+  width: 296px;
+  height: 320px;
+  object-fit: cover;
+  object-position: center; /* удобно для одежды и людей */
+  display: block;
+  flex-shrink: 0;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.textBox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.productTitle {
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 27px;
+  color: #000000;
+}
+
+.priceContainer {
+  display: flex;
+  gap: 10px;
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.price {
+  color: #000000;
+}
+
+.oldPrice {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.discount {
+  width: 58px;
+  height: 28px;
+  background: rgba(255, 51, 51, 0.1);
+  border-radius: 62px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  color: #ff3333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

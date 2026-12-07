@@ -1,0 +1,18 @@
+.section {
+  background-color: black;
+  margin-bottom: 72px;
+}
+
+.logosList {
+  display: flex;
+  gap: 150px;
+  max-width: 1440px;
+  padding: 30px 100px;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.logo {
+  filter: grayscale(1) brightness(0) invert(1);
+  height: 40px;
+}

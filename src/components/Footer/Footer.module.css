@@ -1,0 +1,152 @@
+.footer {
+  width: 1440px;
+  margin: 0 auto;
+  padding-top: 140px;
+  padding-left: 100px;
+  padding-right: 100px;
+  position: relative;
+}
+
+.subscribeForm {
+  position: absolute;
+  top: -90px;
+}
+
+.listBox {
+  display: flex;
+  gap: 114px;
+  margin-bottom: 50px;
+}
+
+.about {
+  width: 248px;
+}
+
+.logo {
+  width: 160px;
+  height: 22px;
+  margin-bottom: 25px;
+  display: block;
+}
+
+.text {
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 35px;
+}
+
+.socialList {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 0; /* Убираем стандартный отступ списка */
+  margin: 0;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.socialLink:hover {
+  background-color: black;
+  border-color: black;
+}
+
+.socialLogo {
+  width: 14px;
+  height: 14px;
+  fill: black;
+  transition: fill 0.3s ease;
+}
+
+.socialLink:hover .socialLogo {
+  fill: white;
+}
+
+.listTitle {
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #000000;
+  margin-bottom: 26px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 20px;
+}
+
+.linkItem {
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+}
+
+.link {
+  color: rgba(0, 0, 0, 0.6);
+  text-decoration: none;
+}
+
+.footerBottom {
+  width: 1240px;
+  border-top: 2px solid rgba(0, 0, 0, 0.2);
+  padding-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.copyright {
+  font-family: 'Satoshi';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 19px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.paymentsList {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+}
+
+.payLink {
+  width: 46px;
+  height: 30px;
+  background: #ffffff;
+  border: 1px solid #d6dce5;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: fill 0.3s ease;
+}
+
+.payments {
+  width: 32px;
+  height: auto;
+}
+
+.payLink:hover {
+  background: #d6dce5;
+}
